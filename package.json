@@ -1,0 +1,20 @@
+{
+  "name": "autype-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Validation and maintenance tooling for the official Autype Agent Skills.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test test/*.test.mjs",
+    "format": "prettier --check .",
+    "format:fix": "prettier --write .",
+    "check": "pnpm validate && pnpm test && pnpm format",
+    "sync:resources": "node scripts/sync-public-resources.mjs",
+    "check:resources": "node scripts/sync-public-resources.mjs --check"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "yaml": "^2.9.0"
+  },
+  "packageManager": "pnpm@10.15.0"
+}

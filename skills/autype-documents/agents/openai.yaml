@@ -1,0 +1,6 @@
+interface:
+  display_name: "Autype Documents"
+  short_description: "Create professional documents with Autype"
+  brand_color: "#29A46B"
+  default_prompt:
+    "Use $autype-documents to create and validate a professional document with Autype."

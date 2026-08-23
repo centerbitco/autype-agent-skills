@@ -1,0 +1,114 @@
+{
+  "name": "Example Corporate Style",
+  "description": "Reusable A4 style with one page variant and footer.",
+  "definition": {
+    "fontFamily": "Arial",
+    "fontSize": 11,
+    "color": "#1f2937",
+    "document": {
+      "type": "pdf",
+      "size": "A4",
+      "orientation": "portrait"
+    },
+    "styles": {
+      "schemaVersion": 2,
+      "layoutUnit": "mm",
+      "h1": {
+        "fontFamily": "Arial",
+        "fontSize": 24,
+        "fontWeight": "bold",
+        "color": "#145f46"
+      },
+      "text": {
+        "fontFamily": "Arial",
+        "fontSize": 11,
+        "color": "#1f2937"
+      },
+      "pages": [
+        {
+          "id": "default-page",
+          "variant": "default",
+          "format": "A4",
+          "orientation": "portrait",
+          "margins": {
+            "mode": "fixed",
+            "top": 24,
+            "right": 20,
+            "bottom": 24,
+            "left": 20
+          },
+          "objects": [
+            {
+              "id": "accent-band",
+              "type": "shape",
+              "shape": "rectangle",
+              "layer": "background",
+              "anchor": "page",
+              "frame": {
+                "top": 0,
+                "left": 0,
+                "width": 4,
+                "height": 297
+              },
+              "fill": {
+                "type": "color",
+                "color": "#145f46"
+              }
+            }
+          ],
+          "footerRegionId": "default-footer"
+        }
+      ],
+      "regions": [
+        {
+          "id": "default-footer",
+          "kind": "footer",
+          "box": {
+            "width": "content",
+            "edgeOffset": 10,
+            "height": 10
+          },
+          "grid": {
+            "columns": ["1fr", "auto"],
+            "rows": ["auto"],
+            "cells": [
+              {
+                "id": "footer-title",
+                "row": 1,
+                "column": 1,
+                "blocks": [
+                  {
+                    "id": "document-title",
+                    "type": "field",
+                    "field": "documentTitle",
+                    "fontFamily": "Arial",
+                    "fontSize": 9,
+                    "color": "#4b5563"
+                  }
+                ]
+              },
+              {
+                "id": "footer-page",
+                "row": 1,
+                "column": 2,
+                "align": "end",
+                "blocks": [
+                  {
+                    "id": "page-number",
+                    "type": "field",
+                    "field": "pageNumber",
+                    "prefix": "Page ",
+                    "fontFamily": "Arial",
+                    "fontSize": 9,
+                    "color": "#4b5563",
+                    "align": "right"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
